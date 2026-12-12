@@ -1,0 +1,10 @@
+package {
+    name = "sql_pool"
+    version = "0.1.0"
+    license = "MIT"
+}
+dependencies {}
+dev_dependencies {}
+build { entry = "sql_pool.k" output = "build" }
+test { directory = "tests" }
+verification { directory = "verification" }
