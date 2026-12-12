@@ -1,0 +1,8 @@
+{
+  "scope": "最多 16 个由调用方持有的数据库连接，独占借用、票据回收，事务未清理或错误连接隔离。无驱动自建连接。",
+  "domain": "事务状态、回滚结果与归还票号组合。",
+  "mutant": [
+    "        p.slots[j].ticket = 0; if dirty && !rolled_back { p.slots[j].healthy = false; } return true; } }",
+    "        p.slots[j].ticket = 0; if dirty || !rolled_back { p.slots[j].healthy = false; } return true; } }"
+  ]
+}
